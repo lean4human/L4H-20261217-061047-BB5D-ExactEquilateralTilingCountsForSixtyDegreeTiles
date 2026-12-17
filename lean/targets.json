@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-061047-BB5D-ExactEquilateralTilingCountsForSixtyDegreeTiles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b0f5000984adbdd73cb9b0b2d0e952f1cafab90a510a2e996a5ed3c4005f0c68",
+      "source": {
+        "revision": "aed35677d584e4ba6184da3a11e40f8f7f37e1d8",
+        "path": "README.md",
+        "sha256": "0a8068b1f9c5309e9816c8eb598bbfd8edb07d4df30bee140c5af291b1c05b41",
+        "authors": [
+          "Yan X Zhang"
+        ],
+        "locator": "Section 3.2, Conjecture 3, second assertion, and Theorem 5, printed p. 7. Section 3.1, pp. 5–6, defines equiconstructibility and gives the count equivalence in Conjecture 2.",
+        "prior_credit": "Zhang posed the classification and gave the sufficient construction. Harries’s divisibility theorem in Beeson’s paper yields the necessary count form. Herdt constructed the dissection with 1440 tiles, and Bonfioli recorded a verified witness at that count."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each tile satisfying the assumptions below, define\n$$M=3\\left\\lceil\\frac{a^2+b^2-a-b}{ab}\\right\\rceil.$$\nZhang conjectured that for every nonnegative integer $N$, an equilateral triangle of some positive real side length can be tiled by exactly $N$ congruent copies of this tile if and only if there is a positive integer $m$ with $m\\ge M$ and $N=abm^2$.\n\nTheorem 5 gives the sufficient direction. The area identity is $S^2=abN$ for outer side length $S$. Beeson’s Corollary 1 gives the necessary form $N=abm^2$ for a positive integer $m$. The lower bound on $m$ is the additional requirement in the conjecture.",
+          "title": "Zhang’s exact tile-count conjecture for equilateral triangles and tiles with a sixty-degree angle",
+          "value": "The statement makes the proposed cutoff testable for every primitive tile of this angle type. A single tiling below the stated cutoff refutes the classification."
+        },
+        "zh": {
+          "statement": "对每种满足下列假设的小三角形，定义\n$$M=3\\left\\lceil\\frac{a^2+b^2-a-b}{ab}\\right\\rceil.$$\nYan X Zhang 猜想，对每个非负整数 $N$，存在一个边长为正实数的等边三角形，恰好可用 $N$ 个与该小三角形全等的铺块铺满，当且仅当存在正整数 $m$，使得 $m\\ge M$ 且 $N=abm^2$。\n\n定理 5 给出充分性。若外三角形边长为 $S$，则面积关系为 $S^2=abN$。Beeson 的推论 1 证明，可铺砌时块数必为 $N=abm^2$，其中 $m$ 为正整数。猜想进一步要求 $m$ 满足所给下界。",
+          "title": "张氏关于用含六十度角的三角形铺砌等边三角形的块数分类猜想",
+          "value": "命题把下界写成适用于每种本原六十度角铺块的可检验条件。只需给出一种铺块在其门槛以下的铺砌，即可否证这一分类。"
+        }
+      }
+    }
+  }
 }
